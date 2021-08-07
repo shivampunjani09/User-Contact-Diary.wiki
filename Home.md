@@ -8,15 +8,15 @@
 
 **Research:**
 
-_Ageing:_
+###  _Ageing:_
 
 •	Never deteriorates.
 
-_Cost:_
+###  _Cost:_
 
 •	Free, open source
 
-_Benefits:_
+###  _Benefits:_
 
 
 •	Single source of accessing, adding, deleting all the contacts
@@ -36,7 +36,7 @@ _Benefits:_
 
 •	Accessible anywhere, anytime.
 
-_Features:_
+###  _Features:_
 
 •	Scalable and efficient
 
@@ -52,7 +52,7 @@ _Features:_
 
 •	Search box available to make the contact searching process smoother
 
-_Define your system:_
+ ### _Define your system:_
 
 •	Add, delete, view, search, edit contacts
 
@@ -60,32 +60,32 @@ _Define your system:_
 
 •	Search contacts by name or phone number.
 
-_SWOT analysis:_
+###  _SWOT analysis:_
 
  
 ![SWOT Analysis_ User contact diary](https://user-images.githubusercontent.com/88567741/128590208-72b2c106-0f3b-4c33-bff6-da40f860e26f.jpg)
 
 
-_4W’s and 1’H:_
+###  _4W’s and 1’H:_
 
 Who:
-### People of any age wanted to learn
+ People of any age wanted to learn
 
 Where:
-### Laptops, computers, and systems with C compiler supported.
+ Laptops, computers, and systems with C compiler supported.
 
 When:
-### Anytime
+ Anytime
 
 What:
-### Contact information of the user.
+ Contact information of the user.
 
 How:
-### Download the console application from the Github profile.
+ Download the console application from the Github profile.
 
 **_Requirements:_**
 
-_User and system requirements:_
+###  _User and system requirements:_
 
 •	Responsive
 
@@ -101,24 +101,23 @@ _User and system requirements:_
 
 
 
+ ### _Hardware configuration:_
 
-_Hardware configuration:_
+ RAM:	4 MB RAM
 
-### RAM:	4 MB RAM
+ HDD:	500 GB HDD
 
-### HDD:	500 GB HDD
+ Monitor: 15” digital color monitor
 
-### Monitor: 15” digital color monitor
-
-### Display type: 	VGA
-
+ Display type: 	VGA
 
 
-_Software configurations:_
 
-###  OS: Windows 98
+###  _Software configurations:_
 
-###  Dev c++ installed or online C compiler can be used in other case
+ OS: Windows 98
+
+ Dev c++ installed or online C compiler can be used in other case
 
 
 
